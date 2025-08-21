@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="formControler">
+      <center>
+        <h1>Register Form</h1>
+      </center>
+      <form name="registation" onsubmit="form()">
+        <label>Frist Name:</label>
+        <input name="Frist_name" id="fname" type="text" /><br />
+        <label>Last Name:</label>
+        <input name="last_name" id="Lname" type="text" /><br />
+        <label>Father Name:</label>
+        <input name="Father_name" id="fatherN" type="text" /><br />
+        <label>Mother Name:</label>
+        <input name="mother_name" id="Mname" type="text" /><br />
+
+        <label>Email:</label>
+        <input name="Email" type="email" /><br />
+        <label class="">Password:</label>
+        <input name="Password" type="password" /><br />
+        <label>Number:</label>
+        <input name="Number" type="number" /><br />
+        <label>Courese:</label>
+        <select class="Courese" name="courese">
+          <option value="select">Select</option>
+          <option value="bca">BCA</option>
+          <option value="bba">BBA</option>
+          <option value="b.tech">B.Tech</option>
+          <option value="mba">MBA</option>
+        </select>
+        <label>Date of Birth:</label>
+        <input name="dob" type="date" /><br />
+
+        <label>Country:</label>
+        <select class="country" name="country">
+          <option value="Select">Select</option>
+          <option value="India">India</option>
+          <option value="Uk">UK</option>
+          <option value="USA">USA</option>
+          <option value="Germany">Germany</option>
+        </select>
+        <label for="bio">Address:</label>
+        <textarea class="bio" name="bio" rows="4"></textarea>
+
+        <center>
+          <input
+            class="submit"
+            type="submit"
+            value="submit"
+            onclick="formSubmit"
+          />
+        </center>
+      </form>
+    </div>
+  </body>
+  <script>
+    function form() {
+      let frist = document.forms["registation"]["fname"].value;
+      if (frist == "") {
+        alert("Frist name not fill Up");
+      }
+      let last = document.forms["registation"]["Lname"].value;
+      if (last == "") {
+        alert("Last Name not fill Up");
+      }
+    }
+  </script>
+</html>
